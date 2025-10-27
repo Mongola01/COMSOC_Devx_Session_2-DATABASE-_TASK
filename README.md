@@ -20,16 +20,7 @@ Task 4.a: Functionality for Editing/Updating a user's details.
 
 Task 4.b: Functionality for Searching for users.
 
-Author: Mongola01
-
-
 ▶️ How to Run
-Run the main script from your terminal to access the interactive CLI menu:
+Run the main script from your terminal to access the interactive CLI menu: "node index.js"
 
-Bash
-
-node index.js
-🧑‍💻 Author
-GitHub: [Your GitHub Username/Link]
-
-Assignment: DevX Session 2 Task
+Author: Mongola01
